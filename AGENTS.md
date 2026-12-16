@@ -141,4 +141,8 @@ This repository has no shared dev branch. Long-lived branches: `main` (productio
 
 The accepted normal product is a56823b; b198efe has its identical Git tree. The final independent recheck passed 30 cases with no findings, retaining the original 94 passed cases. Follow kb/HANDOFF.md for current public context. Record-only release SHAs may differ only with actual app/runtime/config parity evidence.
 
-Normal final acceptance is complete at 926bd25. Main and Abdul keep the accepted text-only menu. This derek-dev branch now intentionally renders 36 authentic menu-item photos (19 confirmed, 17 likely), with 2 uncertain and 58 missing across 96 entries. See kb/menu-photos.json for public provenance and kb/HANDOFF.md for the scoped review checkpoint. Never propagate this variation to main/Abdul without a separate request. Preserve the accepted design and use the scoped update route; no new research/design cycle.
+Normal final acceptance is complete at 926bd25. This dev branch renders 36 authentic menu-item photos (19 confirmed, 17 likely), with 2 uncertain and 58 missing across 96 entries. See kb/menu-photos.json for public provenance and kb/HANDOFF.md for the scoped review checkpoint. Preserve the accepted design and use the scoped update route; no new research/design cycle.
+
+<!-- roost:guide:start -->
+Read [docs/roost/sandbox-and-production.md](docs/roost/sandbox-and-production.md) before working on this app.
+<!-- roost:guide:end -->
